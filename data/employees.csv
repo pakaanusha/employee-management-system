@@ -1,0 +1,31 @@
+emp_code,full_name,email,phone,department,designation,salary,join_date,city
+EMP1001,Anusha Varma,anusha.varma0@company.com,9798935572,Testing,Test Engineer,550000,2020-09-04,Chennai
+EMP1002,Ravi Nair,ravi.nair1@company.com,9330530419,Engineering,Senior Software Engineer,1100000,2020-07-14,Hyderabad
+EMP1003,Priya Kumar,priya.kumar2@company.com,9555824009,Engineering,Senior Software Engineer,1100000,2020-04-21,Mumbai
+EMP1004,Kiran Nair,kiran.nair3@company.com,9728720317,Engineering,Senior Software Engineer,1160000,2019-04-02,Visakhapatnam
+EMP1005,Sneha Rao,sneha.rao4@company.com,9254892713,Support,IT Support Engineer,460000,2020-10-10,Visakhapatnam
+EMP1006,Arjun Rao,arjun.rao5@company.com,9713326042,Engineering,Senior Software Engineer,1200000,2022-06-04,Visakhapatnam
+EMP1007,Divya Sharma,divya.sharma6@company.com,9764656492,Finance,Accountant,430000,2026-06-15,Pune
+EMP1008,Rahul Varma,rahul.varma7@company.com,9488246102,HR,HR Manager,940000,2022-03-23,Bengaluru
+EMP1009,Meena Sharma,meena.sharma8@company.com,9663925448,Finance,Finance Analyst,670000,2024-12-15,Chennai
+EMP1010,Suresh Nair,suresh.nair9@company.com,9649683695,Engineering,Associate Software Engineer,460000,2021-06-05,Pune
+EMP1011,Lakshmi Iyer,lakshmi.iyer10@company.com,9183344353,Engineering,Senior Software Engineer,1180000,2024-06-23,Chennai
+EMP1012,Vikram Nair,vikram.nair11@company.com,9173833652,HR,HR Manager,910000,2023-08-23,Mumbai
+EMP1013,Pooja Sharma,pooja.sharma12@company.com,9853221325,Engineering,Senior Software Engineer,1140000,2026-05-23,Pune
+EMP1014,Naveen Varma,naveen.varma13@company.com,9481676682,Engineering,Software Engineer,670000,2020-08-02,Bengaluru
+EMP1015,Swathi Naidu,swathi.naidu14@company.com,9527239380,Testing,QA Analyst,510000,2026-02-06,Pune
+EMP1016,Harish Iyer,harish.iyer15@company.com,9247023327,Finance,Finance Analyst,660000,2023-12-14,Chennai
+EMP1017,Keerthi Iyer,keerthi.iyer16@company.com,9189104138,Testing,QA Analyst,470000,2021-04-22,Bengaluru
+EMP1018,Manoj Reddy,manoj.reddy17@company.com,9382122033,HR,HR Executive,390000,2019-03-14,Visakhapatnam
+EMP1019,Bhavana Varma,bhavana.varma18@company.com,9234745481,Finance,Finance Analyst,680000,2019-08-28,Mumbai
+EMP1020,Sai Gupta,sai.gupta19@company.com,9528400257,HR,HR Manager,960000,2020-08-21,Pune
+EMP1021,Deepika Reddy,deepika.reddy20@company.com,9324157762,Testing,QA Analyst,520000,2021-02-11,Visakhapatnam
+EMP1022,Ajay Reddy,ajay.reddy21@company.com,9708579269,Engineering,Associate Software Engineer,420000,2020-06-20,Hyderabad
+EMP1023,Revathi Sharma,revathi.sharma22@company.com,9259504871,Testing,Test Engineer,650000,2023-06-20,Chennai
+EMP1024,Prakash Patel,prakash.patel23@company.com,9624059081,Engineering,Associate Software Engineer,470000,2026-08-10,Hyderabad
+EMP1025,Nikhil Rao,nikhil.rao24@company.com,9467902431,Engineering,Senior Software Engineer,1140000,2026-06-15,Visakhapatnam
+EMP1026,Sowmya Reddy,sowmya.reddy25@company.com,9257413274,Testing,Test Engineer,630000,2019-09-10,Mumbai
+EMP1027,Varun Sharma,varun.sharma26@company.com,9656624390,Sales,Business Analyst,750000,2021-06-25,Bengaluru
+EMP1028,Anjali Gupta,anjali.gupta27@company.com,9783374319,Finance,Finance Analyst,630000,2022-04-27,Pune
+EMP1029,Teja Kumar,teja.kumar28@company.com,9481782371,Testing,Test Engineer,550000,2019-05-16,Chennai
+EMP1030,Madhavi Kumar,madhavi.kumar29@company.com,9580207058,Sales,Business Analyst,750000,2024-02-08,Hyderabad
